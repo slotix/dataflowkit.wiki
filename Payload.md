@@ -1,3 +1,4 @@
+```json
 {
    "name":"collection2",
    "request":{
@@ -40,3 +41,4 @@
    "format":"json",
    "paginatedResults":false
 }
+```
