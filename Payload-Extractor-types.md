@@ -1,4 +1,4 @@
-# Simple types
+## Simple types
 * text
 * multipleText
 * html
