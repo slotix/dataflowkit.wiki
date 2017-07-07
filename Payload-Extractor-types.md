@@ -1,4 +1,4 @@
-Simple types
+# Simple types
 * text
 * multipleText
 * html
@@ -11,7 +11,7 @@ Const returns a constant value.
 * count
 
 
-Complex types
+# Complex types
 * link
 Two extractors attr="href" and text extractor will be added for specified selector.
 * image
